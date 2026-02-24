@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>World Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>World Clock</h1>
+
+  <div class="controls">
+    <label for="timezone">Choose City / Country:</label>
+    <select id="timezone"></select>
+
+    <label class="clock-format">
+      <input type="checkbox" id="formatToggle">
+      Use 24-hour clock
+    </label>
+  </div>
+
+  <div class="clock">
+    <div id="digitalClock">00:00:00 AM</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
